@@ -1,7 +1,3 @@
-/***********************************************
-> deleteHeader by NightmarketServer
-***********************************************/
-
 const version = 'V2.0.0';
 
 const headersToStrip = [

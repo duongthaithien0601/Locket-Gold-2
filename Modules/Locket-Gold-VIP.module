@@ -1,8 +1,3 @@
-#!name=Locket Gold VIP
-#!desc=Locket Gold - Cache controls, profile badge and friend features.
-#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Locket.png
-#!system=ios
-
 [Rule]
 # Chặn QUIC/UDP cho Locket
 AND,((DOMAIN,firebaseremoteconfig.googleapis.com),(PROTOCOL,UDP)),REJECT

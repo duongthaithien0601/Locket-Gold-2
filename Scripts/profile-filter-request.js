@@ -1,17 +1,3 @@
-/***********************************************
-> Locket AI Filter Modifier, Unblur & Community Gold VIP
-> Phân Phối: Nightmarketserver
-> Tác giả: MinhHiep08 (@minhhiep07)
-> Hỗ trợ: Shadowrocket, Loon, Surge, Quantumult X
-> Tính năng:
-  - Chiều Request: Giả lập US, xóa sạch cache 304, tùy biến Prompt AI.
-  - Chiều Response:
-    1. Tự động nhận diện tài khoản chủ máy (Self): Cấp Gold, vương miện & viền vàng, tự động đăng ký P2P lên Worker.
-    2. Nhận diện bạn bè trong mạng lưới VIP cộng đồng (kích hoạt qua Web hoặc Module): Cấp viền vàng & tim vàng (💛) chuẩn Locket.
-    3. Hỗ trợ argument "all_friends=true" nếu muốn hiện Gold cho toàn bộ bạn bè.
-    4. Gỡ bỏ hoàn toàn mã lỗi (402, 403), gỡ che mờ ảnh (unblur) và cờ khóa đòi Gold trên filter/moment.
-***********************************************/
-
 const WORKER_HOST = "https://locket-vip.mhiep20077.workers.dev";
 const VIP_STORE_KEY = "LOCKET_VIP_COMMUNITY";
 const SELF_UID_KEY = "LOCKET_SELF_UID";
