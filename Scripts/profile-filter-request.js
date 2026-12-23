@@ -118,10 +118,6 @@ if (typeof $response === "undefined") {
 // =========================================================================
 else {
     const reqUrl = (typeof $request !== "undefined" && $request.url) ? $request.url : "";
-    if (reqUrl.includes("generateFilteredImage")) {
-        $done({});
-        return;
-    }
 
     let body = $response.body;
     let status = $response.status || $response.statusCode || 200;
@@ -196,18 +192,6 @@ else {
             // Chỉ gỡ lỗi 402/403 cho tính năng Filter, TUYỆT ĐỐI không ghi đè làm mất dữ liệu bạn bè hay moments
             if (!isFriendsOrFeed && (status === 402 || status === 403 || status === 400)) {
                 status = 200;
-                if (obj && obj.error && reqUrl.includes("generateFilteredImage")) {
-                    obj = {
-                        result: {
-                            status: 200,
-                            is_gold: true,
-                            is_locked: false,
-                            requires_gold: false,
-                            unlocked: true,
-                            data: obj.error.details || {}
-                        }
-                    };
-                }
             }
 
             function unlockSelfUser(userNode) {

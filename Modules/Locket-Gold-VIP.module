@@ -1,5 +1,5 @@
 #!name=Locket Gold VIP
-#!desc=Locket Gold - Chống Cache 304, kích hoạt quyền thuê bao, Photobooth, huy hiệu Profile và mạng lưới bạn bè VIP.
+#!desc=Locket Gold - Cache controls, profile badge and friend features.
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Locket.png
 #!system=ios
 
@@ -46,9 +46,6 @@ deleteHeader_Firebase = type=http-request,pattern=^https?:\/\/firebaseremoteconf
 revenuecat = type=http-response,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers),script-path=https://locket-vip.mhiep20077.workers.dev/js/Locket_minhhiep08.js,requires-body=true,max-size=-1,timeout=60
 
 locket_rc = type=http-response,pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+,script-path=https://locket-vip.mhiep20077.workers.dev/js/Locket_Unlocked.js?v=20261108_10,requires-body=true,max-size=-1,timeout=60
-
-# Locket Photobooth Engine
-locket_pb_req = type=http-request,pattern=^https?:\/\/(us-central1-locket-4252a\.cloudfunctions\.net|api\.locketcamera\.com)\/generateFilteredImage,script-path=https://locket-vip.mhiep20077.workers.dev/js/Locket_Photobooth.js?v=20261108_10,requires-body=true,max-size=-1,timeout=60
 
 # Locket Huy hiệu Profile và Mạng lưới bạn bè VIP
 locket_change_profile = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/changeProfileInfo,script-path=https://locket-vip.mhiep20077.workers.dev/js/locket_filter_unlock.js?v=20261108_10,timeout=60
