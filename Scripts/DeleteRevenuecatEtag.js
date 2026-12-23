@@ -1,3 +1,4 @@
+//# RevenueCat Request Header
 const version = "V1.0.2";
 
 function setHeaderValue(e, a, d) {
