@@ -9,10 +9,6 @@ deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(
 # Locket Firebase Remote Config
 locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/duongthaithien0601/Locket-Gold-2/refs/heads/main/Scripts/UnlockLockerGoldFeatures.js, requires-body=true, max-size=-1, timeout=60
 
-# Locket Huy hiệu Profile 
-locket_change_profile = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/changeProfileInfo,script-path=https://raw.githubusercontent.com/duongthaithien0601/Locket-Gold-2/refs/heads/main/Scripts/profile-filter-request.js?v=20261108_10,timeout=60
-locket_filter_resp = type=http-response,pattern=^https?:\/\/api\.locketcamera\.com\/.+,requires-body=true,max-size=-1,script-path=https://raw.githubusercontent.com/duongthaithien0601/Locket-Gold-2/refs/heads/main/Scripts/profile-filter-response.js?v=20261108_10,timeout=60
-
 [Host]
 firebaseremoteconfigrealtime.googleapis.com = 0.0.0.0
 
